@@ -1,0 +1,6 @@
+{
+  "name": "Zé Delivery - Combos de Ofertas",
+  "description": "Bebida gelada em minutos com promoções exclusivas de combos e fardos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
